@@ -200,7 +200,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   color: var(--dim); padding-top: 3px;
 }
 .spec dd { font-size: 14px; }
-.spec dd a { color: var(--accent); margin-right: 18px; border-bottom: 1px solid transparent; }
+.spec dd a { color: var(--accent); margin-right: 18px; border-bottom: 1px solid transparent; white-space: nowrap; display: inline-block; }
 .spec dd a:hover { border-color: var(--accent); }
 .spec-lg > div { grid-template-columns: 200px 1fr; padding: 20px 0; }
 .chip {
